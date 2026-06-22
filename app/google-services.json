@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "849783226737",
+    "firebase_url": "https://lab4-faizatul-oct25-default-rtdb.firebaseio.com",
+    "project_id": "lab4-faizatul-oct25",
+    "storage_bucket": "lab4-faizatul-oct25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849783226737:android:c46f7d091b3a2e22ed36d0",
+        "android_client_info": {
+          "package_name": "com.example.lab4_faizatul_oct25"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_8KNCOjvIksJtzLu0Ix8RGQI7EiPMKvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849783226737:android:c87ec5ef7424b2e4ed36d0",
+        "android_client_info": {
+          "package_name": "com.example.lab5_faizatul_oct25"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_8KNCOjvIksJtzLu0Ix8RGQI7EiPMKvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
